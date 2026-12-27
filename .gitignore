@@ -1,0 +1,6 @@
+*.json
+.streamlit/secrets.toml
+__pycache__/
+.venv/
+venv312/
+*.log
